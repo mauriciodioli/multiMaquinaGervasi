@@ -44,9 +44,9 @@ flowchart TD
 
 The repository separates controllers, models, utilities, templates and static assets. ## Industrial connectivity and remote integration
 
-The platform supports remote industrial integration via VPN, including sensors, PLCs and inverters. Device communication and diagnostics include Modbus TCP and SNMP, with inverter-specific integration modules and diagnostic scripts. This architecture enables remote access to industrial equipment without requiring direct public exposure of device interfaces.
+The platform uses a microservices-based architecture for remote industrial integration via VPN, including sensors, PLCs and inverters. Device communication and diagnostics include Modbus TCP and SNMP, with inverter-specific integration modules and diagnostic scripts. This architecture enables remote access to industrial equipment without requiring direct public exposure of device interfaces.
 
-VPN deployment and live PLC/sensor connectivity are described as part of the system architecture; they have not been independently tested in this documentation update.
+Microservice topology, VPN deployment and live PLC/sensor connectivity are described as part of the system architecture; they have not been independently tested in this documentation update.
 
 ## Repository structure
 
