@@ -48,6 +48,10 @@ The platform uses a microservices-based architecture for remote industrial integ
 
 Microservice topology, VPN deployment and live PLC/sensor connectivity are described as part of the system architecture; they have not been independently tested in this documentation update.
 
+## Infrastructure and security
+
+Industrial microservices communicate with remote equipment through VPN connectivity. The containerized application architecture separates industrial communication from web-facing workflows. Authentication and user sessions protect application access; private network routing limits direct exposure of industrial device interfaces. Nginx and HTTPS/TLS are part of the deployment architecture as described by the project owner; the live configuration has not been independently audited. Internal network addresses and credentials are intentionally omitted.
+
 ## Repository structure
 
 - `src/controller/`: application and engineering logic.
