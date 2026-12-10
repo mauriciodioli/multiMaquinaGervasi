@@ -39,10 +39,14 @@ flowchart TD
 | Web application | Flask, Blueprints, Jinja2, JavaScript |
 | Persistence | SQLAlchemy, relational database drivers |
 | Reporting | Matplotlib, ReportLab, openpyxl |
-| Industrial integration dependencies | Modbus, SNMP |
+| Industrial connectivity | VPN-based remote integration, Modbus TCP, SNMP |
 | Deployment | Docker, Docker Compose, AWS EC2, CI workflows |
 
-The repository separates controllers, models, utilities, templates and static assets. Industrial protocol dependencies are present; this overview does not assert that every protocol or machine integration is deployed.
+The repository separates controllers, models, utilities, templates and static assets. ## Industrial connectivity and remote integration
+
+The platform supports remote industrial integration via VPN, including sensors, PLCs and inverters. Device communication and diagnostics include Modbus TCP and SNMP, with inverter-specific integration modules and diagnostic scripts. This architecture enables remote access to industrial equipment without requiring direct public exposure of device interfaces.
+
+VPN deployment and live PLC/sensor connectivity are described as part of the system architecture; they have not been independently tested in this documentation update.
 
 ## Repository structure
 
